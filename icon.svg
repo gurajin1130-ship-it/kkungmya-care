@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="꿍먀 케어">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDECF3"/>
+      <stop offset="0.55" stop-color="#F7D9E8"/>
+      <stop offset="1" stop-color="#E9DEFA"/>
+    </linearGradient>
+    <radialGradient id="face" cx="0.38" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#FFF7E9"/>
+      <stop offset="1" stop-color="#F4DFC2"/>
+    </radialGradient>
+    <linearGradient id="ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1D9B8"/>
+      <stop offset="1" stop-color="#DFC094"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="118" fill="url(#bg)"/>
+  <circle cx="256" cy="140" r="132" fill="#FFFFFF" opacity="0.26"/>
+
+  <!-- ears -->
+  <g transform="rotate(-24 138 196)">
+    <ellipse cx="138" cy="196" rx="54" ry="76" fill="url(#ear)"/>
+  </g>
+  <g transform="rotate(24 374 196)">
+    <ellipse cx="374" cy="196" rx="54" ry="76" fill="url(#ear)"/>
+  </g>
+
+  <!-- head -->
+  <ellipse cx="256" cy="286" rx="150" ry="138" fill="url(#face)"/>
+
+  <!-- eyes -->
+  <ellipse cx="203" cy="274" rx="17" ry="21" fill="#3E3444"/>
+  <ellipse cx="309" cy="274" rx="17" ry="21" fill="#3E3444"/>
+  <circle cx="209" cy="265" r="6" fill="#FFFFFF" opacity="0.92"/>
+  <circle cx="315" cy="265" r="6" fill="#FFFFFF" opacity="0.92"/>
+
+  <!-- blush -->
+  <ellipse cx="159" cy="314" rx="25" ry="15" fill="#FFB3C4" opacity="0.78"/>
+  <ellipse cx="353" cy="314" rx="25" ry="15" fill="#FFB3C4" opacity="0.78"/>
+
+  <!-- muzzle -->
+  <ellipse cx="256" cy="332" rx="57" ry="43" fill="#FFFBF3"/>
+  <path d="M256 314c10-7 22-7 31 0-9 9-22 14-31 14s-22-5-31-14c9-7 21-7 31 0z" fill="#4A3C50"/>
+  <path d="M256 332v13" stroke="#4A3C50" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M256 345c-8 11-21 13-29 4" stroke="#4A3C50" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M256 345c8 11 21 13 29 4" stroke="#4A3C50" stroke-width="7" stroke-linecap="round" fill="none"/>
+
+  <!-- collar -->
+  <path d="M192 402c40 24 88 24 128 0" stroke="#FF8FA3" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <circle cx="256" cy="424" r="15" fill="#F5B942"/>
+  <circle cx="256" cy="424" r="5.5" fill="#FFE3A8"/>
+</svg>
